@@ -1,2 +1,2 @@
 # StudyDocuments
-공부 정리 자료
+공부 자료 정리
