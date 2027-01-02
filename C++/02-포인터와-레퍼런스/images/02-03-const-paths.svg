@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">const가 막는 두 가지 쓰기</title>
+<desc id="desc">const Player 포인터로는 체력을 수정할 수 없지만 주소를 바꿀 수 있다. Player를 가리키는 상수 포인터로는 체력을 수정할 수 있지만 주소를 바꿀 수 없다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="236" rx="16" fill="#f7f9fc"/>
+<rect x="18" y="18" width="411" height="200" rx="12" fill="#fff" stroke="#d0deec"/>
+<rect x="19" y="19" width="409" height="43" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="223.5" y="47" fill="#174dac" font-size="21" class="code" data-space="397">const Player* p = &amp;a;</text>
+<rect x="36" y="80" width="189" height="52" rx="10" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="130.5" y="113" fill="#455d76" font-size="21" class="code" data-space="173">p = &amp;b;</text>
+<path d="M233 106L263 106" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M273 106l-11 -6l0 12Z"/>
+<rect x="282" y="80" width="128" height="52" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="346" y="113" fill="#006857" font-size="20" data-space="112">가능</text>
+<rect x="36" y="146" width="189" height="52" rx="10" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="130.5" y="179" fill="#455d76" font-size="21" class="code" data-space="173">p-&gt;hp = 50;</text>
+<path d="M233 172L263 172" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M273 172l-11 -6l0 12Z"/>
+<rect x="282" y="146" width="128" height="52" rx="10" fill="#ffebe4" stroke="#fac2aa"/>
+<text x="346" y="179" fill="#a53920" font-size="20" data-space="112">금지</text>
+<rect x="451" y="18" width="411" height="200" rx="12" fill="#fff" stroke="#d0deec"/>
+<rect x="452" y="19" width="409" height="43" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="656.5" y="47" fill="#006857" font-size="21" class="code" data-space="397">Player* const p = &amp;a;</text>
+<rect x="469" y="80" width="189" height="52" rx="10" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="563.5" y="113" fill="#455d76" font-size="21" class="code" data-space="173">p = &amp;b;</text>
+<path d="M666 106L696 106" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M706 106l-11 -6l0 12Z"/>
+<rect x="715" y="80" width="128" height="52" rx="10" fill="#ffebe4" stroke="#fac2aa"/>
+<text x="779" y="113" fill="#a53920" font-size="20" data-space="112">금지</text>
+<rect x="469" y="146" width="189" height="52" rx="10" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="563.5" y="179" fill="#455d76" font-size="21" class="code" data-space="173">p-&gt;hp = 50;</text>
+<path d="M666 172L696 172" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M706 172l-11 -6l0 12Z"/>
+<rect x="715" y="146" width="128" height="52" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="779" y="179" fill="#006857" font-size="20" data-space="112">가능</text>
+</svg>

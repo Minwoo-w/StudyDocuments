@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="268" viewBox="0 0 880 268" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">물약 전달 방식에 따른 두 플레이어의 체력</title>
+<desc id="desc">참조 전달은 하나를 공유해 첫 사람만 회복한다. 값 전달은 각자 복사한 하나를 소비해 두 사람 모두 회복하고 원래 물약은 한 개 남는다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="268" rx="16" fill="#f7f9fc"/>
+<rect x="18" y="18" width="412" height="232" rx="12" fill="#fff" stroke="#d0deec"/>
+<rect x="19" y="19" width="410" height="43" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="224" y="47" fill="#174dac" font-size="21" class="code" data-space="398">Drink(PotionSlot&amp; slot)</text>
+<rect x="39" y="78" width="165" height="48" rx="10" fill="#fff" stroke="#d0deec"/>
+<text x="121.5" y="108" fill="#162c42" font-size="18" data-space="149">A 체력 100</text>
+<rect x="244" y="78" width="165" height="48" rx="10" fill="#fff" stroke="#d0deec"/>
+<text x="326.5" y="108" fill="#162c42" font-size="18" data-space="149">B 체력 40</text>
+<path d="M121 128L163.16212083652937 150.32112279580969" stroke="#174dac" stroke-width="2.6"/>
+<path fill="#174dac" d="M172 155l-6.914340757303483 -10.44949242269173l-5.614652645028393 10.605454996164742Z"/>
+<path d="M326 128L282.8749607680174 150.39184729352942" stroke="#174dac" stroke-width="2.6"/>
+<path fill="#174dac" d="M274 155l12.52734846870148 0.2560084836928125l-5.5297832477646836 -10.649952921620878Z"/>
+<rect x="87" y="157" width="274" height="42" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="224" y="184" fill="#174dac" font-size="18" data-space="258">같은 슬롯 1 → 0</text>
+<text x="224" y="232" fill="#174dac" font-size="19">원본에 0개 남음</text>
+<rect x="450" y="18" width="412" height="232" rx="12" fill="#fff" stroke="#d0deec"/>
+<rect x="451" y="19" width="410" height="43" rx="10" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="656" y="47" fill="#6238a2" font-size="21" class="code" data-space="398">Drink(PotionSlot slot)</text>
+<rect x="471" y="78" width="165" height="48" rx="10" fill="#fff" stroke="#d0deec"/>
+<text x="553.5" y="108" fill="#162c42" font-size="18" data-space="149">A 체력 100</text>
+<rect x="676" y="78" width="165" height="48" rx="10" fill="#fff" stroke="#d0deec"/>
+<text x="758.5" y="108" fill="#162c42" font-size="18" data-space="149">B 체력 100</text>
+<path d="M553 128L553 144" stroke="#6238a2" stroke-width="2.6"/>
+<path fill="#6238a2" d="M553 154l5.999999999999999 -11l-12 7.347880794884119e-16Z"/>
+<path d="M758 128L758 144" stroke="#6238a2" stroke-width="2.6"/>
+<path fill="#6238a2" d="M758 154l5.999999999999999 -11l-12 7.347880794884119e-16Z"/>
+<rect x="471" y="157" width="165" height="42" rx="10" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="553.5" y="184" fill="#6238a2" font-size="17" data-space="149">복사본 1 → 0</text>
+<rect x="676" y="157" width="165" height="42" rx="10" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="758.5" y="184" fill="#6238a2" font-size="17" data-space="149">복사본 1 → 0</text>
+<text x="656" y="232" fill="#6238a2" font-size="19">원본에 1개 남음</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="259" viewBox="0 0 880 259" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">두 몬스터의 멤버 배치와 패딩</title>
+<desc id="desc">한 칸은 한 바이트다. MonsterA는 hp 앞에 세 칸, state 뒤에 세 칸이 비어 총 12바이트다. MonsterB는 hp 앞에 두 칸이 비어 총 8바이트다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="259" rx="16" fill="#f7f9fc"/>
+<text x="440" y="36" fill="#162c42" font-size="21">MSVC 예제  ·  한 칸은 1바이트  ·  회색은 패딩</text>
+<text x="222.5" y="76" fill="#45617d" font-size="17">0</text>
+<text x="275.5" y="76" fill="#45617d" font-size="17">1</text>
+<text x="328.5" y="76" fill="#45617d" font-size="17">2</text>
+<text x="381.5" y="76" fill="#45617d" font-size="17">3</text>
+<text x="434.5" y="76" fill="#45617d" font-size="17">4</text>
+<text x="487.5" y="76" fill="#45617d" font-size="17">5</text>
+<text x="540.5" y="76" fill="#45617d" font-size="17">6</text>
+<text x="593.5" y="76" fill="#45617d" font-size="17">7</text>
+<text x="646.5" y="76" fill="#45617d" font-size="17">8</text>
+<text x="699.5" y="76" fill="#45617d" font-size="17">9</text>
+<text x="752.5" y="76" fill="#45617d" font-size="17">10</text>
+<text x="805.5" y="76" fill="#45617d" font-size="17">11</text>
+<text x="102" y="111" fill="#162c42" font-size="21" class="code">MonsterA</text>
+<text x="102" y="139" fill="#45617d" font-size="17">12바이트</text>
+<rect x="197" y="87" width="51" height="59" rx="5" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="222.5" y="122" fill="#174dac" font-size="16" class="code">rank</text>
+<rect x="250" y="87" width="51" height="59" rx="5" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="303" y="87" width="51" height="59" rx="5" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="356" y="87" width="51" height="59" rx="5" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="409" y="87" width="51" height="59" rx="5" fill="#f0e8ff" stroke="#cdb8f4"/>
+<rect x="462" y="87" width="51" height="59" rx="5" fill="#f0e8ff" stroke="#cdb8f4"/>
+<rect x="515" y="87" width="51" height="59" rx="5" fill="#f0e8ff" stroke="#cdb8f4"/>
+<rect x="568" y="87" width="51" height="59" rx="5" fill="#f0e8ff" stroke="#cdb8f4"/>
+<rect x="621" y="87" width="51" height="59" rx="5" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="646.5" y="122" fill="#006857" font-size="16" class="code">state</text>
+<rect x="674" y="87" width="51" height="59" rx="5" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="727" y="87" width="51" height="59" rx="5" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="780" y="87" width="51" height="59" rx="5" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="409" y="87" width="210" height="59" rx="5" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="514" y="124" fill="#6238a2" font-size="20" class="code">hp  (int)</text>
+<text x="102" y="195" fill="#162c42" font-size="21" class="code">MonsterB</text>
+<text x="102" y="223" fill="#45617d" font-size="17">8바이트</text>
+<rect x="197" y="171" width="51" height="59" rx="5" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="222.5" y="206" fill="#174dac" font-size="16" class="code">rank</text>
+<rect x="250" y="171" width="51" height="59" rx="5" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="275.5" y="206" fill="#006857" font-size="16" class="code">state</text>
+<rect x="303" y="171" width="51" height="59" rx="5" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="356" y="171" width="51" height="59" rx="5" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="409" y="171" width="51" height="59" rx="5" fill="#f0e8ff" stroke="#cdb8f4"/>
+<rect x="462" y="171" width="51" height="59" rx="5" fill="#f0e8ff" stroke="#cdb8f4"/>
+<rect x="515" y="171" width="51" height="59" rx="5" fill="#f0e8ff" stroke="#cdb8f4"/>
+<rect x="568" y="171" width="51" height="59" rx="5" fill="#f0e8ff" stroke="#cdb8f4"/>
+<rect x="409" y="171" width="210" height="59" rx="5" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="514" y="208" fill="#6238a2" font-size="20" class="code">hp  (int)</text>
+<path d="M623 171L623 230" stroke="#006857" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="727" y="207" fill="#45617d" font-size="18">객체 끝</text>
+</svg>

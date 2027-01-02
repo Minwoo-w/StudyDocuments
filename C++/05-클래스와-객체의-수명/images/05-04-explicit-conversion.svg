@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="234" viewBox="0 0 880 234" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">암시적 변환을 막는 explicit</title>
+<desc id="desc">explicit Health(int)가 있으면 ReadHealth에 정수 100만 넘길 수 없다. Health를 직접 생성한 경우 const Health 참조에 연결된다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="234" rx="16" fill="#f7f9fc"/>
+<rect x="20" y="16" width="840" height="44" rx="10" fill="#192f49" stroke="#192f49"/>
+<text x="440" y="45" fill="#fff" font-size="20" data-space="824">explicit Health(int)    ·    ReadHealth(const Health&amp; hp)</text>
+<rect x="20" y="78" width="314" height="62" rx="10" fill="#fff" stroke="#d0deec"/>
+<text x="177" y="116" fill="#162c42" font-size="21" class="code" data-space="298">ReadHealth(100)</text>
+<path d="M340 109L366 109" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M376 109l-11 -6l0 12Z"/>
+<rect x="382" y="78" width="246" height="62" rx="10" fill="#ffebe4" stroke="#fac2aa"/>
+<text x="505" y="116" fill="#a53920" font-size="21" data-space="230">암시적 변환 필요</text>
+<path d="M634 109L660 109" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M670 109l-11 -6l0 12Z"/>
+<rect x="676" y="78" width="184" height="62" rx="10" fill="#ffebe4" stroke="#fac2aa"/>
+<text x="768" y="116" fill="#a53920" font-size="21" data-space="168">컴파일 오류</text>
+<rect x="20" y="155" width="314" height="62" rx="10" fill="#fff" stroke="#d0deec"/>
+<text x="177" y="193" fill="#162c42" font-size="21" class="code" data-space="298">ReadHealth(Health{100})</text>
+<path d="M340 186L366 186" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M376 186l-11 -6l0 12Z"/>
+<rect x="382" y="155" width="246" height="62" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="505" y="193" fill="#006857" font-size="21" data-space="230">Health 직접 생성</text>
+<path d="M634 186L660 186" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M670 186l-11 -6l0 12Z"/>
+<rect x="676" y="155" width="184" height="62" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="768" y="193" fill="#006857" font-size="21" data-space="168">호출 가능</text>
+</svg>

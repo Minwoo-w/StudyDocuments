@@ -149,9 +149,34 @@ int main() {
 
 `Health corrected{-5};`에서 explicit이 허용하는 것은 호출부에 타입을 적어 직접 생성한 부분이다. -5가 1이 된 것은 maximum의 초기화 식 때문이다. 마지막으로 current가 1을 읽을 수 있는 이유는 maximum이 먼저 선언되어 있기 때문이다.
 
-## 다시 읽을 때 확인할 것
+---
 
-- 함수에 정수 하나를 넘겼는데 클래스 생성자가 호출된다면 매개변수 타입과 생성자의 `explicit` 여부를 확인한다.
+## 빠른 복습 · 정수를 Health로 바꿀 수 있는 곳
+
+### 1. 생성자가 호출된 이유
+
+`ShowHealth(100)`을 호출했더니 `Health created` 다음에 `100`이 찍혔다. 매개변수는 `const Health&`다. `Health(int)`에 `explicit`이 없어 정수로 임시 객체를 만든 뒤 참조를 연결할 수 있었다.
+
+### 2. explicit Health(int)를 선언한 경우
+
+![explicit Health(int)가 있으면 ReadHealth에 정수 100만 넘길 수 없다. Health를 직접 생성한 경우 const Health 참조에 연결된다.](images/05-04-explicit-conversion.png)
+
+| 호출 또는 초기화 | 결과 | 이유 |
+| --- | --- | --- |
+| `Health a{100};`, `Health b(100);` | 가능 | 직접 생성한다. |
+| `Health c = 100;`, `ReadHealth(100)` | 불가 | 정수의 암시적 변환이 필요하다. |
+| `Health d = {100};` | 불가 | 복사 목록 초기화에서 explicit 생성자가 선택된다. |
+| `ReadHealth(Health{100})`, `Health e = Health{100};` | 가능 | 이미 Health를 만들었다. |
+
+`Health f = a;`처럼 기존 객체를 복사하는 일은 복사 생성자가 담당한다. 두 인자를 받는 생성자도 `explicit`이면 `ReadHealth({30, 100})`처럼 목록만 넘기는 호출을 막을 수 있다.
+
+### 3. C#에서 쓰던 explicit과 비교하기
+
+C#의 `explicit operator Health`는 `(Health)100` 같은 명시적 변환을 정의한다. C++ 생성자의 `explicit`은 해당 생성자를 어떤 초기화에 사용할 수 있는지 제한한다.
+
+`Health corrected{-5};`에서 -5를 1로 보정한 것은 `maximum`의 초기화 식이다. `explicit`은 입력값의 범위를 검사하지 않는다.
+
+---
 
 ## 참고 자료
 
@@ -159,4 +184,4 @@ int main() {
 - [C++ 표준 초안 · 변환 생성자와 explicit](https://eel.is/c++draft/class.conv.ctor)
 - [Microsoft Learn · C# 사용자 정의 변환 연산자](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/user-defined-conversion-operators)
 
-[← 05-03. 집합체 — 생성자 없이 어떻게 값을 전달할 수 있을까?](05-03-집합체와-초기화.md) · [전체 목차](../../README.md) · [05-05. 객체의 수명 — 객체는 언제 생성되고 사라질까? →](05-05-객체의-수명.md)
+[← 05-03. 집합체](05-03-집합체와-초기화.md) · [전체 목차](../../README.md) · [05-05. friend와 접근 권한 →](05-05-friend와-접근-권한.md)

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="272" viewBox="0 0 880 272" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">세 바이트를 보는 뷰와 별도 문자열 복사</title>
+<desc id="desc">원본 용사 안에서 용만 읽는 뷰는 세 바이트 뒤에 널 문자가 없다. 복사한 문자열은 바로 뒤에 널 문자를 가진다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="272" rx="16" fill="#f7f9fc"/>
+<text x="108" y="35" fill="#45617d" font-size="18">UTF-8</text>
+<text x="342" y="36" fill="#174dac" font-size="22">용</text>
+<text x="618" y="36" fill="#006857" font-size="22">사</text>
+<text x="804" y="35" fill="#45617d" font-size="18">끝</text>
+<rect x="20" y="53" width="168" height="48" rx="10" fill="#fff" stroke="#d0deec"/>
+<text x="104" y="83" fill="#162c42" font-size="19" data-space="152">원본 name</text>
+<rect x="206" y="53" width="90" height="48" rx="5" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="251" y="84" fill="#174dac" font-size="21" class="code" data-space="86">EC</text>
+<rect x="298" y="53" width="90" height="48" rx="5" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="343" y="84" fill="#174dac" font-size="21" class="code" data-space="86">9A</text>
+<rect x="390" y="53" width="90" height="48" rx="5" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="435" y="84" fill="#174dac" font-size="21" class="code" data-space="86">A9</text>
+<rect x="482" y="53" width="90" height="48" rx="5" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="527" y="84" fill="#006857" font-size="21" class="code" data-space="86">EC</text>
+<rect x="574" y="53" width="90" height="48" rx="5" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="619" y="84" fill="#006857" font-size="21" class="code" data-space="86">82</text>
+<rect x="666" y="53" width="90" height="48" rx="5" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="711" y="84" fill="#006857" font-size="21" class="code" data-space="86">AC</text>
+<rect x="758" y="53" width="90" height="48" rx="5" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="803" y="84" fill="#455d76" font-size="21" class="code" data-space="86">00</text>
+<path d="M207 106L207 118" stroke="#174dac" stroke-width="2"/>
+<path d="M207 118L478 118" stroke="#174dac" stroke-width="2"/>
+<path d="M478 118L478 106" stroke="#174dac" stroke-width="2"/>
+<rect x="20" y="130" width="168" height="48" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="104" y="160" fill="#174dac" font-size="19" data-space="152">뷰 first</text>
+<rect x="206" y="130" width="273" height="48" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="342.5" y="160" fill="#174dac" font-size="19" class="code" data-space="257">first.size() = 3</text>
+<path d="M495 154L531 154" stroke="#174dac" stroke-width="2.6"/>
+<path fill="#174dac" d="M541 154l-11 -6l0 12Z"/>
+<text x="695" y="160" fill="#174dac" font-size="19" class="code">strlen(first.data()) = 6</text>
+<rect x="20" y="201" width="168" height="48" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="104" y="231" fill="#006857" font-size="19" data-space="152">복사본 copy</text>
+<rect x="206" y="201" width="90" height="48" rx="5" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="251" y="232" fill="#174dac" font-size="21" class="code" data-space="86">EC</text>
+<rect x="298" y="201" width="90" height="48" rx="5" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="343" y="232" fill="#174dac" font-size="21" class="code" data-space="86">9A</text>
+<rect x="390" y="201" width="90" height="48" rx="5" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="435" y="232" fill="#174dac" font-size="21" class="code" data-space="86">A9</text>
+<rect x="482" y="201" width="90" height="48" rx="5" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="527" y="232" fill="#455d76" font-size="21" class="code" data-space="86">00</text>
+<text x="717" y="231" fill="#006857" font-size="18" class="code">strlen(copy.c_str()) = 3</text>
+</svg>

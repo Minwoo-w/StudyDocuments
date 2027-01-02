@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="264" viewBox="0 0 880 264" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">Health의 비공개 멤버에 접근하는 경로</title>
+<desc id="desc">외부에서 current를 직접 바꿀 수 없다. 공개 함수 Heal은 값을 수정하고 친구 함수 Print는 const Health 참조를 통해 읽는다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="264" rx="16" fill="#f7f9fc"/>
+<rect x="20" y="18" width="282" height="62" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="161" y="56" fill="#174dac" font-size="21" class="code" data-space="266">hero.Heal(80)</text>
+<rect x="20" y="102" width="282" height="62" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="161" y="140" fill="#006857" font-size="21" class="code" data-space="266">Print(const Health&amp;)</text>
+<rect x="20" y="186" width="282" height="62" rx="10" fill="#ffebe4" stroke="#fac2aa"/>
+<text x="161" y="224" fill="#a53920" font-size="20" class="code" data-space="266">hero.current = 150;</text>
+<rect x="624" y="18" width="236" height="230" rx="10" fill="#fff" stroke="#d0deec"/>
+<text x="742" y="63" fill="#162c42" font-size="21" class="code">Health</text>
+<text x="742" y="99" fill="#45617d" font-size="18" class="code">private</text>
+<rect x="644" y="115" width="196" height="50" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="742" y="147" fill="#174dac" font-size="21" class="code" data-space="180">current</text>
+<rect x="644" y="178" width="196" height="50" rx="10" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="742" y="210" fill="#455d76" font-size="21" class="code" data-space="180">maximum</text>
+<text x="454" y="45" fill="#174dac" font-size="18">멤버 함수에서 수정</text>
+<path d="M314 62L605 62" stroke="#174dac" stroke-width="2.6"/>
+<path fill="#174dac" d="M615 62l-11 -6l0 12Z"/>
+<text x="460" y="121" fill="#006857" font-size="18" data-space="286">friend로 접근 허용</text>
+<text x="460" y="146" fill="#006857" font-size="18" data-space="286">const 참조로 수정 제한</text>
+<path d="M314 159L605 159" stroke="#006857" stroke-width="2.6"/>
+<path fill="#006857" d="M615 159l-11 -6l0 12Z"/>
+<text x="454" y="213" fill="#a53920" font-size="18">외부 직접 접근 금지</text>
+<path d="M314 230L588 230" stroke="#a53920" stroke-width="2.5"/>
+<path d="M588 220L588 240" stroke="#a53920" stroke-width="4"/>
+</svg>

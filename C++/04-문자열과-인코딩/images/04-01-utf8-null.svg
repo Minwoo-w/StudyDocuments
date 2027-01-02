@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="222" viewBox="0 0 880 222" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">용사의 배열 크기와 길이</title>
+<desc id="desc">UTF-8의 용과 사는 세 바이트씩 차지한다. 널 문자 한 칸을 더하면 배열은 일곱 칸이다. strlen은 여섯 바이트를 센다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="222" rx="16" fill="#f7f9fc"/>
+<text x="440" y="36" fill="#162c42" font-size="21">UTF-8    ·    char raw[ ] = "용사";</text>
+<rect x="20" y="55" width="358" height="42" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="199" y="83" fill="#174dac" font-size="21" data-space="342">용</text>
+<rect x="380" y="55" width="358" height="42" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="559" y="83" fill="#006857" font-size="21" data-space="342">사</text>
+<rect x="740" y="55" width="120" height="42" rx="10" fill="#ffebe4" stroke="#fac2aa"/>
+<text x="800" y="82" fill="#a53920" font-size="18" data-space="104">널 문자</text>
+<rect x="21" y="103" width="118" height="52" rx="5" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="80" y="137" fill="#174dac" font-size="24" class="code" data-space="114">EC</text>
+<rect x="141" y="103" width="118" height="52" rx="5" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="200" y="137" fill="#174dac" font-size="24" class="code" data-space="114">9A</text>
+<rect x="261" y="103" width="118" height="52" rx="5" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="320" y="137" fill="#174dac" font-size="24" class="code" data-space="114">A9</text>
+<rect x="381" y="103" width="118" height="52" rx="5" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="440" y="137" fill="#006857" font-size="24" class="code" data-space="114">EC</text>
+<rect x="501" y="103" width="118" height="52" rx="5" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="560" y="137" fill="#006857" font-size="24" class="code" data-space="114">82</text>
+<rect x="621" y="103" width="118" height="52" rx="5" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="680" y="137" fill="#006857" font-size="24" class="code" data-space="114">AC</text>
+<rect x="741" y="103" width="118" height="52" rx="5" fill="#ffebe4" stroke="#fac2aa"/>
+<text x="800" y="137" fill="#a53920" font-size="24" class="code" data-space="114">00</text>
+<rect x="20" y="165" width="718" height="40" rx="10" fill="#192f49" stroke="#192f49"/>
+<text x="379" y="192" fill="#fff" font-size="21" class="code" data-space="702">strlen(raw) = 6</text>
+<rect x="740" y="165" width="120" height="40" rx="10" fill="#ffebe4" stroke="#fac2aa"/>
+<text x="800" y="191" fill="#a53920" font-size="17" data-space="104">끝 표시</text>
+</svg>

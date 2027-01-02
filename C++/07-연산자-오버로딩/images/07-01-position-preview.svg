@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="259" viewBox="0 0 880 259" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">미리보기와 이동 확정</title>
+<desc id="desc">시작 위치 2, 4에 변위 1, -1을 더한다. 미리보기는 원래 위치가 유지되고, 더하기 대입은 위치 자체를 3, 3으로 바꾼다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="259" rx="16" fill="#f7f9fc"/>
+<rect x="18" y="18" width="412" height="222" rx="12" fill="#fff" stroke="#d0deec"/>
+<rect x="19" y="19" width="410" height="43" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="224" y="47" fill="#174dac" font-size="21" class="code" data-space="398">preview = pos + step</text>
+<rect x="49" y="80" width="44" height="44" rx="6" fill="#192f49" stroke="#192f49"/>
+<rect x="97" y="80" width="44" height="44" rx="6" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="145" y="80" width="44" height="44" rx="6" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="49" y="128" width="44" height="44" rx="6" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="97" y="128" width="44" height="44" rx="6" fill="#e2eeff" stroke="#a1c3f4"/>
+<rect x="145" y="128" width="44" height="44" rx="6" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="49" y="176" width="44" height="44" rx="6" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="97" y="176" width="44" height="44" rx="6" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="145" y="176" width="44" height="44" rx="6" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="71" y="109" fill="#fff" font-size="17">현재</text>
+<text x="119" y="157" fill="#174dac" font-size="17">예상</text>
+<path d="M83 114L98.92893218813452 129.92893218813452" stroke="#174dac" stroke-width="2.6"/>
+<path fill="#174dac" d="M106 137l-3.5355339059327386 -12.020815280171307l-8.48528137423857 8.485281374238571Z"/>
+<text x="309" y="116" fill="#162c42" font-size="20" class="code">pos = (2, 4)</text>
+<text x="309" y="156" fill="#174dac" font-size="19">미리보기 (3, 3)</text>
+<text x="309" y="198" fill="#45617d" font-size="17">새 좌표 값 반환</text>
+<rect x="450" y="18" width="412" height="222" rx="12" fill="#fff" stroke="#d0deec"/>
+<rect x="451" y="19" width="410" height="43" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="656" y="47" fill="#006857" font-size="21" class="code" data-space="398">pos += step</text>
+<rect x="481" y="80" width="44" height="44" rx="6" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="529" y="80" width="44" height="44" rx="6" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="577" y="80" width="44" height="44" rx="6" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="481" y="128" width="44" height="44" rx="6" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="529" y="128" width="44" height="44" rx="6" fill="#d8f5ec" stroke="#8bcfbd"/>
+<rect x="577" y="128" width="44" height="44" rx="6" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="481" y="176" width="44" height="44" rx="6" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="529" y="176" width="44" height="44" rx="6" fill="#edf1f6" stroke="#cbd7e3"/>
+<rect x="577" y="176" width="44" height="44" rx="6" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="503" y="109" fill="#455d76" font-size="17" data-space="42">이전</text>
+<text x="551" y="157" fill="#006857" font-size="17">현재</text>
+<path d="M515 114L530.9289321881345 129.92893218813452" stroke="#006857" stroke-width="2.6"/>
+<path fill="#006857" d="M538 137l-3.5355339059327386 -12.020815280171307l-8.48528137423857 8.485281374238571Z"/>
+<text x="741" y="116" fill="#162c42" font-size="20" class="code">pos = (3, 3)</text>
+<text x="741" y="156" fill="#006857" font-size="19">실제 위치 변경</text>
+<text x="741" y="198" fill="#45617d" font-size="17">원본의 참조 반환</text>
+</svg>

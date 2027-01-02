@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="264" viewBox="0 0 880 264" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">복사본과 원본을 가리키는 두 경로</title>
+<desc id="desc">a와 ref는 같은 Player의 이름이고 ptr에는 그 주소가 담긴다. ref로 체력을 70으로 바꿔도 다른 주소에 복사한 copy는 100이다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="264" rx="16" fill="#f7f9fc"/>
+<rect x="20" y="14" width="840" height="44" rx="10" fill="#192f49" stroke="#192f49"/>
+<text x="440" y="43" fill="#fff" font-size="20" data-space="824">체력 100인 a에서 출발해 복사본과 참조, 포인터를 만든 뒤 ref.hp = 70 실행</text>
+<rect x="24" y="81" width="224" height="60" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="136" y="118" fill="#174dac" font-size="21" class="code" data-space="208">a   /   ref</text>
+<rect x="24" y="168" width="224" height="73" rx="10" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="136" y="197.5" fill="#6238a2" font-size="21" class="code" data-space="208">ptr</text>
+<text x="136" y="225.5" fill="#6238a2" font-size="18" class="code" data-space="208">0x1000</text>
+<rect x="348" y="81" width="224" height="160" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="460" y="156" fill="#174dac" font-size="26" class="code" data-space="208">hp = 70</text>
+<text x="460" y="183" fill="#174dac" font-size="21" class="code" data-space="208">0x1000</text>
+<rect x="616" y="81" width="238" height="160" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="735" y="156" fill="#006857" font-size="26" class="code" data-space="222">hp = 100</text>
+<text x="735" y="183" fill="#006857" font-size="21" class="code" data-space="222">0x2000</text>
+<text x="460" y="114" fill="#174dac" font-size="17">같은 Player</text>
+<text x="735" y="114" fill="#006857" font-size="17">별도 객체 copy</text>
+<path d="M249 111L336 111" stroke="#174dac" stroke-width="2.6"/>
+<path fill="#174dac" d="M346 111l-11 -6l0 12Z"/>
+<path d="M249 205L336 205" stroke="#6238a2" stroke-width="2.6"/>
+<path fill="#6238a2" d="M346 205l-11 -6l0 12Z"/>
+<text x="462" y="224" fill="#174dac" font-size="17">원본</text>
+<text x="735" y="224" fill="#006857" font-size="17">복사 시점의 값</text>
+</svg>

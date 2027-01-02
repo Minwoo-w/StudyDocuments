@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="245" viewBox="0 0 880 245" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">MSVC x64에서 두 Add의 심볼 비교</title>
+  <desc id="desc">Main.obj가 참조하는 정수 버전의 심볼에는 HHH가, Calculator.obj가 정의한 실수 버전에는 MMM이 들어 있다. 두 심볼이 달라 정수 버전을 찾을 수 없다.</desc>
+  <style>
+    text { font: 600 20px "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif; text-anchor: middle; fill: #162c42 }
+    .code { font: bold 22px Consolas, "Liberation Mono", monospace }
+    .small { font-size: 17px; fill: #50657b }
+    .blue { fill: #174dac }
+    .green { fill: #006857 }
+    .white { fill: #fff }
+    .line { fill: none; stroke-width: 2.5; stroke-linejoin: round }
+  </style>
+  <rect width="880" height="245" rx="16" fill="#f7f9fc"/>
+  <text x="24" y="32" class="small" style="text-anchor:start">MSVC x64</text>
+  <text x="377" y="32" class="small">함수 타입과 이름</text>
+  <text x="713" y="32" class="small">맹글링된 심볼</text>
+
+  <rect x="16" y="47" width="848" height="60" rx="9" fill="white" stroke="#adcaf1"/>
+  <rect x="16" y="47" width="188" height="60" rx="9" fill="#dceafe"/>
+  <text x="110" y="84" class="blue">Main.obj 요청</text>
+  <text x="377" y="84" class="code blue">int Add(int, int)</text>
+  <path d="M543 77h37m-9-8 9 8-9 8" class="line" stroke="#3978d0"/>
+  <rect x="733" y="59" width="42" height="36" rx="4" fill="#dceafe"/>
+  <text x="713" y="85" class="code" style="font-size:25px">?Add@@YA<tspan class="blue">HHH</tspan>@Z</text>
+
+  <rect x="16" y="119" width="848" height="60" rx="9" fill="white" stroke="#91d3c3"/>
+  <rect x="16" y="119" width="188" height="60" rx="9" fill="#d3f4ea"/>
+  <text x="110" y="156" class="green" style="font-size:18px">Calculator.obj 제공</text>
+  <text x="377" y="156" class="code green">float Add(float, float)</text>
+  <path d="M543 149h37m-9-8 9 8-9 8" class="line" stroke="#188578"/>
+  <rect x="733" y="131" width="42" height="36" rx="4" fill="#d3f4ea"/>
+  <text x="713" y="157" class="code" style="font-size:25px">?Add@@YA<tspan class="green">MMM</tspan>@Z</text>
+
+  <text x="440" y="220">심볼 불일치  →  Add(int, int)의 정의를 찾지 못함  →  <tspan class="code" fill="#ad3b25">LNK2019</tspan></text>
+</svg>

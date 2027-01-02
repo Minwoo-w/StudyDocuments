@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="275" viewBox="0 0 880 275" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">C# Length가 2인 세 가지 문자열</title>
+<desc id="desc">용사, 용 이모지, e와 결합 악센트는 UTF-16에서 모두 두 코드 단위다. 코드 포인트 수와 화면에 보이는 텍스트 요소 수에는 차이가 있다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="275" rx="16" fill="#f7f9fc"/>
+<text x="110" y="35" fill="#45617d" font-size="18">입력</text>
+<text x="368" y="35" fill="#45617d" font-size="18">UTF-16 코드 단위</text>
+<text x="598" y="35" fill="#45617d" font-size="18">코드 포인트</text>
+<text x="775" y="35" fill="#45617d" font-size="18">텍스트 요소</text>
+<rect x="20" y="51" width="180" height="44" rx="10" fill="#fff" stroke="#d0deec"/>
+<text x="110" y="79" fill="#162c42" font-size="18" data-space="164">용사</text>
+<rect x="221" y="51" width="146" height="44" rx="5" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="294" y="80" fill="#174dac" font-size="21" class="code" data-space="142">C6A9</text>
+<rect x="369" y="51" width="146" height="44" rx="5" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="442" y="80" fill="#174dac" font-size="21" class="code" data-space="142">C0AC</text>
+<rect x="539" y="51" width="118" height="44" rx="10" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="598" y="80" fill="#6238a2" font-size="21" data-space="102">2개</text>
+<rect x="698" y="51" width="151" height="44" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="773.5" y="80" fill="#006857" font-size="21" data-space="135">2개</text>
+<rect x="20" y="106" width="180" height="44" rx="10" fill="#fff" stroke="#d0deec"/>
+<text x="110" y="134" fill="#162c42" font-size="18" data-space="164">용 이모지</text>
+<rect x="221" y="106" width="146" height="44" rx="5" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="294" y="135" fill="#174dac" font-size="21" class="code" data-space="142">D83D</text>
+<rect x="369" y="106" width="146" height="44" rx="5" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="442" y="135" fill="#174dac" font-size="21" class="code" data-space="142">DC09</text>
+<rect x="539" y="106" width="118" height="44" rx="10" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="598" y="135" fill="#6238a2" font-size="21" data-space="102">1개</text>
+<rect x="698" y="106" width="151" height="44" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="773.5" y="135" fill="#006857" font-size="21" data-space="135">1개</text>
+<rect x="20" y="161" width="180" height="44" rx="10" fill="#fff" stroke="#d0deec"/>
+<text x="110" y="189" fill="#162c42" font-size="18" data-space="164">e + 결합 악센트</text>
+<rect x="221" y="161" width="146" height="44" rx="5" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="294" y="190" fill="#174dac" font-size="21" class="code" data-space="142">0065</text>
+<rect x="369" y="161" width="146" height="44" rx="5" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="442" y="190" fill="#174dac" font-size="21" class="code" data-space="142">0301</text>
+<rect x="539" y="161" width="118" height="44" rx="10" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="598" y="190" fill="#6238a2" font-size="21" data-space="102">2개</text>
+<rect x="698" y="161" width="151" height="44" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="773.5" y="190" fill="#006857" font-size="21" data-space="135">1개</text>
+<rect x="20" y="219" width="840" height="40" rx="10" fill="#192f49" stroke="#192f49"/>
+<text x="440" y="246" fill="#fff" font-size="20" data-space="824">C# Length는 세 경우 모두 2   ·   화면에는 각각 2개, 1개, 1개로 보인다.</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="269" viewBox="0 0 880 269" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">빈 중괄호를 썼을 때 level의 초기화</title>
+<desc id="desc">초기값 없는 int level은 집합체 Player에서는 생략한 원소의 초기화로 0이다. Enemy는 값 초기화 중 0이 되지만 빈 생성자 본문이 있는 Boss는 미초기화 상태다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="269" rx="16" fill="#f7f9fc"/>
+<rect x="20" y="15" width="840" height="44" rx="10" fill="#192f49" stroke="#192f49"/>
+<text x="440" y="44" fill="#fff" font-size="20" data-space="824">지역 객체를 T obj{}; 로 만들 때, 초기값 없이 선언한 int level은?</text>
+<rect x="20" y="78" width="272" height="63" rx="10" fill="#fff" stroke="#d0deec"/>
+<text x="156" y="102.5" fill="#162c42" font-size="21" class="code" data-space="256">Player</text>
+<text x="156" y="130.5" fill="#45617d" font-size="17" data-space="256">생성자 선언 없음</text>
+<path d="M156 144L156 153" stroke="#174dac" stroke-width="2.6"/>
+<path fill="#174dac" d="M156 163l5.999999999999999 -11l-12 7.347880794884119e-16Z"/>
+<rect x="20" y="166" width="272" height="87" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="156" y="190" fill="#174dac" font-size="17">집합체 초기화</text>
+<text x="156" y="212" fill="#174dac" font-size="16" data-space="263">생략한 int를 {}로 초기화</text>
+<text x="156" y="242" fill="#174dac" font-size="20" class="code">level = 0</text>
+<rect x="304" y="78" width="272" height="63" rx="10" fill="#fff" stroke="#d0deec"/>
+<text x="440" y="102.5" fill="#162c42" font-size="21" class="code" data-space="256">Enemy</text>
+<text x="440" y="130.5" fill="#45617d" font-size="17" data-space="256">Enemy() = default;</text>
+<path d="M440 144L440 153" stroke="#006857" stroke-width="2.6"/>
+<path fill="#006857" d="M440 163l5.999999999999999 -11l-12 7.347880794884119e-16Z"/>
+<rect x="304" y="166" width="272" height="87" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="440" y="190" fill="#006857" font-size="17">값 초기화</text>
+<text x="440" y="212" fill="#006857" font-size="16" data-space="263">생성자 호출 전에 0으로 초기화</text>
+<text x="440" y="242" fill="#006857" font-size="20" class="code">level = 0</text>
+<rect x="588" y="78" width="272" height="63" rx="10" fill="#fff" stroke="#d0deec"/>
+<text x="724" y="102.5" fill="#162c42" font-size="21" class="code" data-space="256">Boss</text>
+<text x="724" y="130.5" fill="#45617d" font-size="17" data-space="256">Boss() {}</text>
+<path d="M724 144L724 153" stroke="#a53920" stroke-width="2.6"/>
+<path fill="#a53920" d="M724 163l5.999999999999999 -11l-12 7.347880794884119e-16Z"/>
+<rect x="588" y="166" width="272" height="87" rx="10" fill="#ffebe4" stroke="#fac2aa"/>
+<text x="724" y="190" fill="#a53920" font-size="17">값 초기화</text>
+<text x="724" y="212" fill="#a53920" font-size="16" data-space="263">먼저 0으로 채우는 단계가 없음</text>
+<text x="724" y="242" fill="#a53920" font-size="20">읽기 전 대입 필요</text>
+</svg>

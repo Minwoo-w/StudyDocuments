@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="223" viewBox="0 0 880 223" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">같은 원본을 두 방식으로 복사</title>
+<desc id="desc">원본의 현재 체력과 마나 30과 10은 기본 복사 생성자로 복사된다. 직접 작성한 빈 복사 생성자에서는 선언 옆의 초기값 100과 50이 쓰인다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="223" rx="16" fill="#f7f9fc"/>
+<rect x="18" y="63" width="211" height="97" rx="10" fill="#192f49" stroke="#192f49"/>
+<text x="123.5" y="104.5" fill="#fff" font-size="21" data-space="195">원본 a</text>
+<text x="123.5" y="132.5" fill="#dceafe" font-size="18" data-space="195">체력 30 · 마나 10</text>
+<path d="M229 112L260 112" stroke="#45617d" stroke-width="2"/>
+<path d="M260 62L260 162" stroke="#45617d" stroke-width="2"/>
+<path d="M260 62L288 62" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M298 62l-11 -6l0 12Z"/>
+<path d="M260 162L288 162" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M298 162l-11 -6l0 12Z"/>
+<rect x="305" y="20" width="275" height="82" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="442.5" y="54" fill="#174dac" font-size="21" class="code" data-space="259">= default;</text>
+<text x="442.5" y="82" fill="#174dac" font-size="18" data-space="259">원본 멤버를 복사</text>
+<rect x="305" y="121" width="275" height="82" rx="10" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="442.5" y="155" fill="#6238a2" font-size="21" data-space="259">빈 본문 { }</text>
+<text x="442.5" y="183" fill="#6238a2" font-size="18" data-space="259">선언 옆 초기값 사용</text>
+<path d="M585 62L619 62" stroke="#174dac" stroke-width="2.6"/>
+<path fill="#174dac" d="M629 62l-11 -6l0 12Z"/>
+<path d="M585 162L619 162" stroke="#6238a2" stroke-width="2.6"/>
+<path fill="#6238a2" d="M629 162l-11 -6l0 12Z"/>
+<rect x="635" y="20" width="226" height="82" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="748" y="54" fill="#174dac" font-size="21" data-space="210">복사본 b</text>
+<text x="748" y="82" fill="#174dac" font-size="18" data-space="210">체력 30 · 마나 10</text>
+<rect x="635" y="121" width="226" height="82" rx="10" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="748" y="155" fill="#6238a2" font-size="21" data-space="210">복사본 b</text>
+<text x="748" y="183" fill="#6238a2" font-size="18" data-space="210">체력 100 · 마나 50</text>
+</svg>

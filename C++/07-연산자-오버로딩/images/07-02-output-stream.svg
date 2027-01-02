@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="243" viewBox="0 0 880 243" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">같은 스트림으로 이어지는 좌표 출력</title>
+<desc id="desc">좌표를 log로 보내면 대괄호 안에 좌표가 찍힌다. cout에 직접 보내면 좌표가 먼저 찍히고 log는 빈 문자열로 남는다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="243" rx="16" fill="#f7f9fc"/>
+<rect x="20" y="16" width="840" height="44" rx="10" fill="#192f49" stroke="#192f49"/>
+<text x="440" y="45" fill="#fff" font-size="20" data-space="824">log &lt;&lt; next;   실행 후   log.str()을 대괄호로 감싸서 출력</text>
+<rect x="20" y="78" width="198" height="68" rx="10" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="119" y="119" fill="#455d76" font-size="21" class="code" data-space="182">log &lt;&lt; next</text>
+<path d="M224 112L250 112" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M260 112l-11 -6l0 12Z"/>
+<rect x="266" y="78" width="314" height="68" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="423" y="105" fill="#006857" font-size="21" data-space="298">받은 out에 출력</text>
+<text x="423" y="133" fill="#006857" font-size="18" data-space="298">log에 (3, 3) 저장</text>
+<path d="M586 112L612 112" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M622 112l-11 -6l0 12Z"/>
+<rect x="628" y="78" width="232" height="68" rx="10" fill="#192f49" stroke="#192f49"/>
+<text x="744" y="105" fill="#fff" font-size="21" class="code" data-space="216">[(3, 3)]</text>
+<text x="744" y="133" fill="#dceafe" font-size="18" data-space="216">콘솔 출력</text>
+<rect x="20" y="159" width="198" height="68" rx="10" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="119" y="200" fill="#455d76" font-size="21" class="code" data-space="182">log &lt;&lt; next</text>
+<path d="M224 193L250 193" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M260 193l-11 -6l0 12Z"/>
+<rect x="266" y="159" width="314" height="68" rx="10" fill="#ffebe4" stroke="#fac2aa"/>
+<text x="423" y="186" fill="#a53920" font-size="21" data-space="298">cout에 직접 출력</text>
+<text x="423" y="214" fill="#a53920" font-size="18" data-space="298">log는 빈 상태</text>
+<path d="M586 193L612 193" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M622 193l-11 -6l0 12Z"/>
+<rect x="628" y="159" width="232" height="68" rx="10" fill="#192f49" stroke="#192f49"/>
+<text x="744" y="186" fill="#fff" font-size="21" class="code" data-space="216">(3, 3)[]</text>
+<text x="744" y="214" fill="#dceafe" font-size="18" data-space="216">콘솔 출력</text>
+</svg>

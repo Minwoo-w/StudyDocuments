@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">포인터에 들어 있는 값과 포인터가 놓인 주소</title>
+<desc id="desc">MSVC x64 예시에서 ptr 자체는 8바이트이고 a의 주소를 담는다. a와 ref는 체력 100을 가진 같은 4바이트 Player를 뜻한다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="236" rx="16" fill="#f7f9fc"/>
+<text x="440" y="36" fill="#162c42" font-size="21">MSVC x64 예시  ·  Player의 유일한 멤버는 int hp</text>
+<text x="198" y="81" fill="#6238a2" font-size="22" data-space="340">&amp;ptr은 0x3000</text>
+<text x="682" y="81" fill="#174dac" font-size="22" data-space="340">&amp;a와 &amp;ref는 모두 0x1000</text>
+<rect x="26" y="96" width="344" height="82" rx="10" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="198" y="132" fill="#6238a2" font-size="25" class="code" data-space="328">ptr : 0x1000</text>
+<text x="198" y="158" fill="#6238a2" font-size="18" data-space="328">포인터에 저장한 주소</text>
+<path d="M376 137L494 137" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M504 137l-11 -6l0 12Z"/>
+<text x="440" y="122" fill="#45617d" font-size="17">역참조</text>
+<rect x="510" y="96" width="344" height="82" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="682" y="132" fill="#174dac" font-size="25" class="code" data-space="328">a.hp : 100</text>
+<text x="682" y="158" fill="#174dac" font-size="18" data-space="328">ref.hp도 같은 멤버</text>
+<text x="198" y="213" fill="#6238a2" font-size="21" data-space="340">sizeof(ptr) → 8바이트</text>
+<text x="682" y="213" fill="#174dac" font-size="21" data-space="340">sizeof(ref) → 4바이트</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="273" viewBox="0 0 880 273" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">Boss의 생성과 소멸 순서</title>
+<desc id="desc">Actor, 무기, Boss 생성자 본문 순으로 진행된다. 블록이 끝나면 Boss 소멸자 본문에서 무기의 공격력 30을 읽은 후 무기, Actor 순서로 정리한다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="273" rx="16" fill="#f7f9fc"/>
+<text x="77" y="61" fill="#45617d" font-size="21">생성</text>
+<text x="77" y="184" fill="#45617d" font-size="21">소멸</text>
+<rect x="157" y="19" width="190" height="70" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="252" y="47" fill="#174dac" font-size="20" data-space="174">① Actor</text>
+<text x="252" y="75" fill="#174dac" font-size="17" data-space="174">기반 클래스</text>
+<rect x="157" y="141" width="190" height="70" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="252" y="169" fill="#174dac" font-size="20" data-space="174">⑥ Actor</text>
+<text x="252" y="197" fill="#174dac" font-size="17" data-space="174">기반 클래스 정리</text>
+<path d="M355 54L395 54" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M405 54l-11 -6l0 12Z"/>
+<path d="M405 176L365 176" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M355 176l11 5.999999999999998l-1.4695761589768238e-15 -12Z"/>
+<rect x="413" y="19" width="190" height="70" rx="10" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="508" y="47" fill="#6238a2" font-size="20" data-space="174">② weapon</text>
+<text x="508" y="75" fill="#6238a2" font-size="17" data-space="174">멤버 객체</text>
+<rect x="413" y="141" width="190" height="70" rx="10" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="508" y="169" fill="#6238a2" font-size="20" data-space="174">⑤ weapon</text>
+<text x="508" y="197" fill="#6238a2" font-size="17" data-space="174">무기 정리</text>
+<path d="M611 54L651 54" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M661 54l-11 -6l0 12Z"/>
+<path d="M661 176L621 176" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M611 176l11 5.999999999999998l-1.4695761589768238e-15 -12Z"/>
+<rect x="669" y="19" width="190" height="70" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="764" y="47" fill="#006857" font-size="20" data-space="174">③ Boss</text>
+<text x="764" y="75" fill="#006857" font-size="17" data-space="174">생성자 본문</text>
+<rect x="669" y="141" width="190" height="70" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="764" y="169" fill="#006857" font-size="20" data-space="174">④ ~Boss()</text>
+<text x="764" y="197" fill="#006857" font-size="17" data-space="174">공격력 30 읽기</text>
+<path d="M764 92L764 127" stroke="#006857" stroke-width="2.6"/>
+<path fill="#006857" d="M764 137l5.999999999999999 -11l-12 7.347880794884119e-16Z"/>
+<text x="650" y="120" fill="#45617d" font-size="17">블록 끝</text>
+<rect x="20" y="223" width="840" height="36" rx="10" fill="#192f49" stroke="#192f49"/>
+<text x="440" y="248" fill="#fff" font-size="20" data-space="824">모든 소멸이 끝난 뒤  Block ended  출력</text>
+</svg>

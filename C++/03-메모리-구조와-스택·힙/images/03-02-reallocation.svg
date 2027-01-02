@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="235" viewBox="0 0 880 235" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">같은 벡터, 달라진 원소 주소</title>
+<desc id="desc">더 큰 공간으로 재할당한 뒤 벡터 주소 A는 유지된다. 기존 원소 주소 B는 무효가 되고 새 주소 C에서 값 30과 40을 읽을 수 있다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="235" rx="16" fill="#f7f9fc"/>
+<rect x="20" y="20" width="150" height="65" rx="10" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="95" y="59.5" fill="#455d76" font-size="21" data-space="134">재할당 전</text>
+<rect x="200" y="20" width="201" height="65" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="300.5" y="59.5" fill="#174dac" font-size="21" class="code" data-space="185">&amp;damage = A</text>
+<path d="M407 52L482 52" stroke="#174dac" stroke-width="2.6"/>
+<path fill="#174dac" d="M492 52l-11 -6l0 12Z"/>
+<rect x="499" y="20" width="165" height="65" rx="10" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="581.5" y="59.5" fill="#6238a2" font-size="21" data-space="149">주소 B</text>
+<rect x="687" y="20" width="85" height="65" rx="5" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="729.5" y="59.5" fill="#6238a2" font-size="21" data-space="81">30</text>
+<rect x="774" y="20" width="85" height="65" rx="5" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="816.5" y="59.5" fill="#6238a2" font-size="21" data-space="81">40</text>
+<rect x="20" y="102" width="150" height="65" rx="10" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="95" y="141.5" fill="#455d76" font-size="21" data-space="134">재할당 후</text>
+<rect x="200" y="102" width="201" height="65" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="300.5" y="141.5" fill="#174dac" font-size="21" class="code" data-space="185">&amp;damage = A</text>
+<path d="M407 134L482 134" stroke="#174dac" stroke-width="2.6"/>
+<path fill="#174dac" d="M492 134l-11 -6l0 12Z"/>
+<rect x="499" y="102" width="165" height="65" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="581.5" y="141.5" fill="#006857" font-size="21" data-space="149">주소 C</text>
+<rect x="687" y="102" width="85" height="65" rx="5" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="729.5" y="141.5" fill="#006857" font-size="21" data-space="81">30</text>
+<rect x="774" y="102" width="85" height="65" rx="5" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="816.5" y="141.5" fill="#006857" font-size="21" data-space="81">40</text>
+<rect x="20" y="180" width="840" height="40" rx="10" fill="#ffebe4" stroke="#fac2aa"/>
+<text x="440" y="207" fill="#a53920" font-size="20" data-space="824">주소 B를 담은 기존 포인터는 무효  ·  첫 원소 주소를 다시 얻으면 C</text>
+</svg>

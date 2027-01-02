@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="269" viewBox="0 0 880 269" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">bar[c++]의 실행 순서</title>
+<desc id="desc">커서의 이전 상태 0을 저장하고 원본 c를 1로 옮긴다. 인덱스 연산자는 0번 칸의 5를 읽는다. 다음 대입은 1번 칸을 바꾼다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="269" rx="16" fill="#f7f9fc"/>
+<text x="440" y="34" fill="#162c42" font-size="21" class="code">int before = bar[c++];</text>
+<rect x="20" y="53" width="168" height="72" rx="10" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="104" y="82" fill="#455d76" font-size="21" data-space="152">① 시작</text>
+<text x="104" y="110" fill="#455d76" font-size="18" data-space="152">c.index = 0</text>
+<path d="M194 89L220 89" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M230 89l-11 -6l0 12Z"/>
+<rect x="236" y="53" width="292" height="72" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="382" y="82" fill="#174dac" font-size="21" data-space="276">② 후위 증가</text>
+<text x="382" y="110" fill="#174dac" font-size="18" data-space="276">c는 1로 이동, 0번 사본 반환</text>
+<path d="M534 89L560 89" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M570 89l-11 -6l0 12Z"/>
+<rect x="576" y="53" width="284" height="72" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="718" y="82" fill="#006857" font-size="21" data-space="268">③ 인덱스 연산</text>
+<text x="718" y="110" fill="#006857" font-size="18" data-space="268">0번 칸을 읽어 before = 5</text>
+<text x="331" y="163" fill="#45617d" font-size="17">0번</text>
+<text x="475" y="163" fill="#45617d" font-size="17">1번</text>
+<text x="619" y="163" fill="#45617d" font-size="17">2번</text>
+<rect x="20" y="181" width="200" height="59" rx="10" fill="#fff" stroke="#d0deec"/>
+<text x="120" y="217.5" fill="#162c42" font-size="21" class="code" data-space="184">bar[c] = 4;</text>
+<rect x="260" y="181" width="142" height="59" rx="5" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="331" y="217.5" fill="#006857" font-size="22" class="code" data-space="138">5</text>
+<rect x="404" y="181" width="142" height="59" rx="5" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="475" y="217.5" fill="#174dac" font-size="22" data-space="138">2 → 4</text>
+<rect x="548" y="181" width="142" height="59" rx="5" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="619" y="217.5" fill="#455d76" font-size="22" class="code" data-space="138">1</text>
+<text x="777" y="217" fill="#174dac" font-size="19" class="code">c.index = 1</text>
+</svg>

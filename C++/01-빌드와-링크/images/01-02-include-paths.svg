@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="284" viewBox="0 0 880 284" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">같은 헤더가 두 번역 단위에 들어가는 경로</title>
+<desc id="desc">Main.cpp와 Player.cpp가 Player.h를 거쳐 Calculator.h를 각각 읽는다. pragma once는 Main의 두 번째 포함만 막으며 일반 Add의 정의는 두 개 남는다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="284" rx="16" fill="#f7f9fc"/>
+<text x="440" y="37" fill="#162c42" font-size="21">Calculator.h에 일반 함수 Add의 본문과 #pragma once가 있을 때</text>
+<rect x="20" y="57" width="165" height="54" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="102.5" y="91" fill="#174dac" font-size="21" class="code" data-space="149">Main.cpp</text>
+<path d="M191 84L217 84" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M227 84l-11 -6l0 12Z"/>
+<rect x="233" y="57" width="155" height="54" rx="10" fill="#fff" stroke="#d0deec"/>
+<text x="310.5" y="91" fill="#162c42" font-size="21" class="code" data-space="139">Player.h</text>
+<path d="M394 84L420 84" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M430 84l-11 -6l0 12Z"/>
+<rect x="436" y="57" width="206" height="54" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="539" y="91" fill="#174dac" font-size="21" class="code" data-space="190">Calculator.h</text>
+<path d="M648 84L674 84" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M684 84l-11 -6l0 12Z"/>
+<rect x="690" y="57" width="170" height="54" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="775" y="91" fill="#174dac" font-size="21" data-space="154">정의 1개</text>
+<rect x="20" y="165" width="165" height="54" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="102.5" y="199" fill="#006857" font-size="21" class="code" data-space="149">Player.cpp</text>
+<path d="M191 192L217 192" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M227 192l-11 -6l0 12Z"/>
+<rect x="233" y="165" width="155" height="54" rx="10" fill="#fff" stroke="#d0deec"/>
+<text x="310.5" y="199" fill="#162c42" font-size="21" class="code" data-space="139">Player.h</text>
+<path d="M394 192L420 192" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M430 192l-11 -6l0 12Z"/>
+<rect x="436" y="165" width="206" height="54" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="539" y="199" fill="#006857" font-size="21" class="code" data-space="190">Calculator.h</text>
+<path d="M648 192L674 192" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M684 192l-11 -6l0 12Z"/>
+<rect x="690" y="165" width="170" height="54" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="775" y="199" fill="#006857" font-size="21" data-space="154">정의 1개</text>
+<path d="M102 111L102 136" stroke="#174dac" stroke-width="2"/>
+<path d="M102 136L500 136" stroke="#174dac" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M500 136L500 122" stroke="#174dac" stroke-width="2.6"/>
+<path fill="#174dac" d="M500 112l-6.000000000000001 11l12 7.347880794884119e-16Z"/>
+<rect x="159" y="119" width="263" height="34" rx="10" fill="#f7f9fc" stroke="#f7f9fc"/>
+<text x="290" y="142" fill="#174dac" font-size="17">직접 포함은 두 번째라 생략</text>
+<rect x="20" y="232" width="840" height="38" rx="10" fill="#ffebe4" stroke="#fac2aa"/>
+<text x="440" y="258" fill="#a53920" font-size="20" data-space="824">호출 1회  ·  정의 2개   →   링크 오류 LNK2005</text>
+</svg>

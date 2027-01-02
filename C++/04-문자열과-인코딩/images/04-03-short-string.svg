@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="284" viewBox="0 0 880 284" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">MSVC의 짧은 문자열 최적화</title>
+<desc id="desc">MSVC x64 예제에서 한글 다섯 음절 15바이트와 널 문자는 내부 공간에 들어간다. 느낌표 한 바이트가 추가되면 외부 공간을 사용한다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="284" rx="16" fill="#f7f9fc"/>
+<text x="143" y="33" fill="#45617d" font-size="18">MSVC x64 예제 · UTF-8</text>
+<text x="584" y="33" fill="#45617d" font-size="18">문자열 객체 자체는 두 경우 모두 32바이트</text>
+<rect x="18" y="51" width="250" height="70" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="143" y="79" fill="#174dac" font-size="21" data-space="234">용사가나다</text>
+<text x="143" y="107" fill="#174dac" font-size="18" data-space="234">내용 15바이트</text>
+<rect x="302" y="49" width="564" height="74" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<rect x="312" y="58" width="102" height="56" rx="4" fill="#fff" stroke="#d0deec"/>
+<text x="363" y="78" fill="#162c42" font-size="19">용</text>
+<text x="363" y="103" fill="#45617d" font-size="16">3바이트</text>
+<rect x="414" y="58" width="102" height="56" rx="4" fill="#fff" stroke="#d0deec"/>
+<text x="465" y="78" fill="#162c42" font-size="19">사</text>
+<text x="465" y="103" fill="#45617d" font-size="16">3바이트</text>
+<rect x="516" y="58" width="102" height="56" rx="4" fill="#fff" stroke="#d0deec"/>
+<text x="567" y="78" fill="#162c42" font-size="19">가</text>
+<text x="567" y="103" fill="#45617d" font-size="16">3바이트</text>
+<rect x="618" y="58" width="102" height="56" rx="4" fill="#fff" stroke="#d0deec"/>
+<text x="669" y="78" fill="#162c42" font-size="19">나</text>
+<text x="669" y="103" fill="#45617d" font-size="16">3바이트</text>
+<rect x="720" y="58" width="102" height="56" rx="4" fill="#fff" stroke="#d0deec"/>
+<text x="771" y="78" fill="#162c42" font-size="19">다</text>
+<text x="771" y="103" fill="#45617d" font-size="16">3바이트</text>
+<rect x="822" y="58" width="34" height="56" rx="4" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="839" y="92" fill="#455d76" font-size="18" class="code" data-space="31">00</text>
+<text x="584" y="150" fill="#174dac" font-size="17" data-space="560">내부 버퍼 16바이트  =  내용 15바이트 + 널 문자 1바이트</text>
+<rect x="18" y="174" width="250" height="70" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="143" y="202" fill="#006857" font-size="21" data-space="234">용사가나다!</text>
+<text x="143" y="230" fill="#006857" font-size="18" data-space="234">내용 16바이트</text>
+<rect x="302" y="174" width="158" height="70" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="381" y="201" fill="#006857" font-size="19" data-space="142">외부 주소</text>
+<text x="381" y="230" fill="#006857" font-size="17" data-space="142">객체 안에 보관</text>
+<path d="M466 209L507 209" stroke="#006857" stroke-width="2.6"/>
+<path fill="#006857" d="M517 209l-11 -6l0 12Z"/>
+<rect x="524" y="174" width="342" height="70" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="695" y="201" fill="#006857" font-size="19" data-space="326">외부 버퍼 사용</text>
+<text x="695" y="230" fill="#006857" font-size="17" data-space="326">내용 16바이트 + 널 문자 1바이트</text>
+<text x="584" y="269" fill="#006857" font-size="17" data-space="560">이 예제의 capacity()는 31바이트 (널 문자 제외)</text>
+</svg>

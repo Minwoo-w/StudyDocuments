@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="239" viewBox="0 0 880 239" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">전투가 끝난 뒤 원본에 남는 기록</title>
+<desc id="desc">값으로 받으면 Play의 복사본에만 기록이 쌓인다. 참조로 받으면 호출자가 소유한 벡터에 두 건이 남는다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="239" rx="16" fill="#f7f9fc"/>
+<text x="436" y="35" fill="#162c42" font-size="21">Play에서 25와 40을 기록하고 돌아오면?</text>
+<rect x="20" y="53" width="216" height="75" rx="10" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="128" y="83.5" fill="#455d76" font-size="21" class="code" data-space="200">vector&lt;int&gt;</text>
+<text x="128" y="111.5" fill="#455d76" font-size="18" data-space="200">값 전달</text>
+<path d="M242 90.5L268 90.5" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M278 90.5l-11 -6l0 12Z"/>
+<rect x="284" y="53" width="300" height="75" rx="10" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="434" y="83.5" fill="#6238a2" font-size="21" data-space="284">복사본에 추가</text>
+<text x="434" y="111.5" fill="#6238a2" font-size="18" data-space="284">함수 종료 시 복사본 소멸</text>
+<path d="M590 90.5L616 90.5" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M626 90.5l-11 -6l0 12Z"/>
+<rect x="632" y="53" width="228" height="75" rx="10" fill="#192f49" stroke="#192f49"/>
+<text x="746" y="83.5" fill="#fff" font-size="21" data-space="212">main에 0건</text>
+<text x="746" y="111.5" fill="#dceafe" font-size="18" data-space="212">원본은 빈 상태</text>
+<rect x="20" y="145" width="216" height="75" rx="10" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="128" y="175.5" fill="#455d76" font-size="21" class="code" data-space="200">vector&lt;int&gt;&amp;</text>
+<text x="128" y="203.5" fill="#455d76" font-size="18" data-space="200">참조 전달</text>
+<path d="M242 182.5L268 182.5" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M278 182.5l-11 -6l0 12Z"/>
+<rect x="284" y="145" width="300" height="75" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="434" y="175.5" fill="#006857" font-size="21" data-space="284">원본에 추가</text>
+<text x="434" y="203.5" fill="#006857" font-size="18" data-space="284">main이 계속 소유</text>
+<path d="M590 182.5L616 182.5" stroke="#45617d" stroke-width="2.6"/>
+<path fill="#45617d" d="M626 182.5l-11 -6l0 12Z"/>
+<rect x="632" y="145" width="228" height="75" rx="10" fill="#192f49" stroke="#192f49"/>
+<text x="746" y="175.5" fill="#fff" font-size="21" data-space="212">main에 2건</text>
+<text x="746" y="203.5" fill="#dceafe" font-size="18" data-space="212">25, 40</text>
+</svg>

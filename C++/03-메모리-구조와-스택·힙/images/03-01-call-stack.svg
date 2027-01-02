@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="245" viewBox="0 0 880 245" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">CalcDamage가 반환한 25의 행방</title>
+<desc id="desc">가장 늦게 호출된 CalcDamage부터 복귀한다. 25가 Attack의 amount로 복사되고 main의 벡터에 남는다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="245" rx="16" fill="#f7f9fc"/>
+<text x="146" y="35" fill="#45617d" font-size="19">계산 중</text>
+<rect x="18" y="177" width="256" height="48" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="146" y="207" fill="#174dac" font-size="19" class="code" data-space="240">main</text>
+<rect x="18" y="116" width="256" height="48" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="146" y="146" fill="#006857" font-size="19" class="code" data-space="240">Attack</text>
+<rect x="18" y="55" width="256" height="48" rx="10" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="146" y="85" fill="#6238a2" font-size="19" class="code" data-space="240">CalcDamage : 25</text>
+<path d="M277 89L302.8472914459702 122.11684216514928" stroke="#006857" stroke-width="3"/>
+<path fill="#006857" d="M309 130l-2.03808470852238 -12.363098750753682l-9.459789401820858 7.383250264835792Z"/>
+<text x="440" y="35" fill="#45617d" font-size="19">25를 반환한 뒤</text>
+<rect x="312" y="177" width="256" height="48" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="440" y="207" fill="#174dac" font-size="19" class="code" data-space="240">main</text>
+<rect x="312" y="116" width="256" height="48" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="440" y="146" fill="#006857" font-size="19" class="code" data-space="240">Attack : amount = 25</text>
+<path d="M571 150L596.8472914459702 183.11684216514928" stroke="#174dac" stroke-width="3"/>
+<path fill="#174dac" d="M603 191l-2.03808470852238 -12.363098750753682l-9.459789401820858 7.383250264835792Z"/>
+<text x="734" y="35" fill="#45617d" font-size="19">기록을 넣고 복귀한 뒤</text>
+<rect x="606" y="177" width="256" height="48" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="734" y="207" fill="#174dac" font-size="19" class="code" data-space="240">main : damage[0] = 25</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="293" viewBox="0 0 880 293" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">Copy-and-Swap으로 교체되는 배열의 소유권</title>
+<desc id="desc">복사 후 current는 B, temp는 C를 소유한다. 교환 후 current가 C를 갖고 temp가 B를 해제한다. saved의 A는 유지된다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="293" rx="16" fill="#f7f9fc"/>
+<text x="440" y="37" fill="#162c42" font-size="21">saved의 배열 A는 두 칸이고, 첫 칸의 물약 수량은 계속 5개다.</text>
+<text x="250" y="83" fill="#162c42" font-size="19">① A를 새 배열 C에 복사</text>
+<text x="554" y="83" fill="#162c42" font-size="19">② 소유권 교환</text>
+<text x="777" y="83" fill="#162c42" font-size="19">③ 함수 복귀</text>
+<text x="91" y="135" fill="#162c42" font-size="21" class="code">current</text>
+<text x="91" y="214" fill="#162c42" font-size="21" class="code">temp</text>
+<rect x="165" y="101" width="170" height="55" rx="10" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="250" y="135.5" fill="#6238a2" font-size="21" data-space="154">B · 물약 1개</text>
+<rect x="165" y="180" width="170" height="55" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="250" y="214.5" fill="#006857" font-size="21" data-space="154">C · 물약 5개</text>
+<rect x="469" y="101" width="170" height="55" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="554" y="135.5" fill="#006857" font-size="21" data-space="154">C · 물약 5개</text>
+<rect x="469" y="180" width="170" height="55" rx="10" fill="#f0e8ff" stroke="#cdb8f4"/>
+<text x="554" y="214.5" fill="#6238a2" font-size="21" data-space="154">B · 물약 1개</text>
+<path d="M342 128L453.6475116391155 201.50127849575105" stroke="#6238a2" stroke-width="2.6"/>
+<path fill="#6238a2" d="M462 207l-5.8885042944235435 -11.060086671204504l-6.598465805098721 10.02298603306135Z"/>
+<path d="M342 207L462 128" stroke="#f7f9fc" stroke-width="10"/>
+<path d="M342 207L453.6475116391155 133.49872150424895" stroke="#006857" stroke-width="2.6"/>
+<path fill="#006857" d="M462 128l-12.486970099522264 1.0371006381431531l6.598465805098721 10.02298603306135Z"/>
+<path d="M646 128L685 128" stroke="#006857" stroke-width="2.6"/>
+<path fill="#006857" d="M695 128l-11 -6l0 12Z"/>
+<path d="M646 207L685 207" stroke="#6238a2" stroke-width="2.6"/>
+<path fill="#6238a2" d="M695 207l-11 -6l0 12Z"/>
+<rect x="701" y="101" width="153" height="55" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="777.5" y="135.5" fill="#006857" font-size="21" data-space="137">C 유지</text>
+<rect x="701" y="180" width="153" height="55" rx="10" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="777.5" y="214.5" fill="#455d76" font-size="21" data-space="137">B 해제</text>
+<text x="440" y="271" fill="#a53920" font-size="19">①에서 복사가 실패하면 교환을 건너뛰고 current에 물약 1개가 남는다.</text>
+</svg>

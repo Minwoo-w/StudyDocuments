@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="247" viewBox="0 0 880 247" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">벡터 자체와 원소 공간</title>
+<desc id="desc">MSVC 실험에서 지역 벡터 자체는 24바이트다. 기본 할당자가 따로 확보한 공간의 정수 십만 개는 400,000바이트를 차지한다.</desc>
+<style>text{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-weight:600;text-anchor:middle}.code{font-family:Consolas,"Liberation Mono",monospace;font-weight:700}</style>
+<rect width="880" height="247" rx="16" fill="#f7f9fc"/>
+<rect x="20" y="18" width="310" height="164" rx="12" fill="#fff" stroke="#d0deec"/>
+<rect x="21" y="19" width="308" height="43" rx="10" fill="#e2eeff" stroke="#a1c3f4"/>
+<text x="175" y="47" fill="#174dac" font-size="21" data-space="296">스택 · 지역 벡터</text>
+<rect x="452" y="18" width="408" height="164" rx="12" fill="#fff" stroke="#d0deec"/>
+<rect x="453" y="19" width="406" height="43" rx="10" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="656" y="47" fill="#006857" font-size="21" data-space="394">힙 · 원소 저장 공간</text>
+<text x="175" y="106" fill="#174dac" font-size="23" class="code">&amp;damage</text>
+<text x="175" y="153" fill="#174dac" font-size="21">벡터 자체 24바이트</text>
+<text x="656" y="96" fill="#006857" font-size="21" class="code">damage.data()</text>
+<rect x="475" y="108" width="70.8" height="48" rx="5" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="510.4" y="139" fill="#006857" font-size="21" data-space="66.8">0</text>
+<rect x="547.8" y="108" width="70.8" height="48" rx="5" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="583.2" y="139" fill="#006857" font-size="21" data-space="66.8">0</text>
+<rect x="620.6" y="108" width="70.8" height="48" rx="5" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="656" y="139" fill="#006857" font-size="21" data-space="66.8">0</text>
+<rect x="693.4" y="108" width="70.8" height="48" rx="5" fill="#edf1f6" stroke="#cbd7e3"/>
+<text x="728.8" y="139" fill="#455d76" font-size="21" data-space="66.8">…</text>
+<rect x="766.2" y="108" width="70.8" height="48" rx="5" fill="#d8f5ec" stroke="#8bcfbd"/>
+<text x="801.5999999999999" y="139" fill="#006857" font-size="21" data-space="66.8">0</text>
+<path d="M337 109L434 109" stroke="#006857" stroke-width="2.6"/>
+<path fill="#006857" d="M444 109l-11 -6l0 12Z"/>
+<text x="391" y="92" fill="#45617d" font-size="17">첫 원소</text>
+<rect x="20" y="192" width="840" height="40" rx="10" fill="#192f49" stroke="#192f49"/>
+<text x="440" y="219" fill="#fff" font-size="20" data-space="824">MSVC x64 실험    ·    정수 100,000개 × 4바이트 = 400,000바이트</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="554" viewBox="0 0 880 554" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">두 소스 파일이 하나의 실행 파일로 빌드되는 과정</title>
+  <desc id="desc">Main.cpp와 Calculator.cpp는 같은 Calculator.h를 포함한다. 각 번역 단위를 따로 컴파일하고 어셈블하면 Main.obj와 Calculator.obj가 만들어진다. 링커는 Add의 호출을 정의에 연결해 Main.exe를 만든다.</desc>
+  <style>
+    text { font: 600 20px "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif; text-anchor: middle; fill: #162c42 }
+    .step { font-size: 22px; font-weight: 700; text-anchor: start }
+    .number { font: bold 18px Arial, sans-serif; fill: white }
+    .file { font: bold 23px Consolas, "Liberation Mono", monospace }
+    .code { font: 17px Consolas, "Liberation Mono", monospace }
+    .label { font-size: 17px; fill: #50657b }
+    .left { fill: #174dac }
+    .right { fill: #006857 }
+    .rule { fill: none; stroke: #dbe4ed; stroke-width: 1 }
+    .arrow { fill: none; stroke-width: 3; stroke-linejoin: round }
+  </style>
+  <rect width="880" height="554" rx="16" fill="#f7f9fc"/>
+  <path class="rule" d="M20 103H860 M20 201H860 M20 299H860 M20 427H860"/>
+
+  <!-- Source files -->
+  <text x="87" y="61" class="label">소스 파일</text>
+  <rect x="174" y="18" width="330" height="70" rx="10" fill="#dceafe"/>
+  <rect x="528" y="18" width="330" height="70" rx="10" fill="#d3f4ea"/>
+  <text x="339" y="47" class="file left">Main.cpp</text>
+  <text x="693" y="47" class="file right">Calculator.cpp</text>
+  <text x="339" y="72" class="code left">#include "Calculator.h"</text>
+  <text x="693" y="72" class="code right">#include "Calculator.h"</text>
+
+  <!-- Preprocessing -->
+  <circle cx="39" cy="153" r="17" fill="#243e58"/>
+  <text x="39" y="159" class="number">1</text>
+  <text x="68" y="161" class="step">전처리</text>
+  <rect x="174" y="121" width="330" height="64" rx="9" fill="white" stroke="#adcaf1"/>
+  <rect x="528" y="121" width="330" height="64" rx="9" fill="white" stroke="#91d3c3"/>
+  <text x="339" y="161">Add 선언 + main 정의</text>
+  <text x="693" y="161">Add 선언 + Add 정의</text>
+
+  <!-- Compilation -->
+  <circle cx="39" cy="251" r="17" fill="#243e58"/>
+  <text x="39" y="257" class="number">2</text>
+  <text x="68" y="259" class="step">컴파일</text>
+  <rect x="174" y="219" width="330" height="64" rx="9" fill="white" stroke="#adcaf1"/>
+  <rect x="528" y="219" width="330" height="64" rx="9" fill="white" stroke="#91d3c3"/>
+  <text x="339" y="259">Add 호출 코드 생성</text>
+  <text x="693" y="259">두 정수의 덧셈 코드 생성</text>
+
+  <!-- Assembly -->
+  <circle cx="39" cy="359" r="17" fill="#243e58"/>
+  <text x="39" y="365" class="number">3</text>
+  <text x="68" y="367" class="step">어셈블</text>
+  <rect x="174" y="317" width="330" height="84" rx="10" fill="#e4efff" stroke="#adcaf1"/>
+  <rect x="528" y="317" width="330" height="84" rx="10" fill="#ddf6f0" stroke="#91d3c3"/>
+  <text x="339" y="351" class="file left">Main.obj</text>
+  <text x="693" y="351" class="file right">Calculator.obj</text>
+  <text x="339" y="381" class="left">Add(int, int) 참조</text>
+  <text x="693" y="381" class="right">Add(int, int) 정의</text>
+
+  <!-- Each translation unit follows its own path until the link step. -->
+  <path class="arrow" stroke="#3978d0" d="M339 88v22 M339 185v23 M339 283v23 M339 401v26H516"/>
+  <path fill="#3978d0" d="M331 107h16l-8 11z M331 205h16l-8 11z M331 303h16l-8 11z"/>
+  <path class="arrow" stroke="#188578" d="M693 88v22 M693 185v23 M693 283v23 M693 401v26H516"/>
+  <path fill="#188578" d="M685 107h16l-8 11z M685 205h16l-8 11z M685 303h16l-8 11z"/>
+  <path class="arrow" stroke="#243e58" d="M516 427v16"/>
+  <path fill="#243e58" d="M508 440h16l-8 11z"/>
+
+  <!-- Linking -->
+  <circle cx="39" cy="495" r="17" fill="#243e58"/>
+  <text x="39" y="501" class="number">4</text>
+  <text x="68" y="503" class="step">링크</text>
+  <rect x="174" y="454" width="684" height="82" rx="10" fill="#192f49"/>
+  <text x="516" y="486" style="fill:#dfebff;font-size:19px">Add 호출을 정의에 연결</text>
+  <text x="516" y="519" class="file" style="fill:white;font-size:26px">Main.exe</text>
+</svg>
